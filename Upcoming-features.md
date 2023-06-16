@@ -9,4 +9,4 @@ Upcoming features include:
 - Music
 - Improved UI
 
-If there's any new features, enemy types, weapons, or ideas you think would fit well into Icebreaker, submit an issue requesting it!
+If there's any new features, enemy types, weapons, or ideas you think would fit well into Icebreaker, [submit an issue requesting it](https://github.com/wsasaki01/icebreaker/wiki/Reporting-bugs---Requesting-features)!
