@@ -1,6 +1,6 @@
 Found a bug? Want to request a new feature?
 
-Head to the Issues page, `Add Issue` and write a short description.
+Head to the [Issues page](https://github.com/wsasaki01/icebreaker/issues), `New Issue` and write a short description.
 
 If needed, add a screenshot showing your bug, and describe how you can recreate the issue.
 
